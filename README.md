@@ -1,4 +1,10 @@
 # Customer Churn Prediction with Machine Learning
+## Interactive Dashboard
+
+Explore the interactive dashboard to visualize customer churn patterns, compare customer segments, analyze observed monthly charges, and explore predictive model results and SHAP explanations.
+
+Open Interactive Dashboard: https://alexmadu56.github.io/customer-churn-telco-dashboard/
+The dashboard is available in English and Spanish, with light and dark themes.
 
 ## Overview
 
